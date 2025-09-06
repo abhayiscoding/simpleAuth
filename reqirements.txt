@@ -1,0 +1,6 @@
+jsonwebtoken
+bcrypt
+dotenv 
+express 
+cors
+prisma
